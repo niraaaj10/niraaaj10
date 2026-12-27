@@ -1,45 +1,72 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="niraj — Exploring AI, Quantitative Finance & Algorithmic Trading" width="100%">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1220,100:18364d&height=200&section=header&text=niraj&fontSize=65&fontColor=F8FAFC&fontAlignY=45&desc=Exploring%20AI%2C%20Quantitative%20Finance%20%26%20Algorithmic%20Trading&descSize=15&descAlignY=65&descColor=8DD9ED" />
 </p>
 
+<box border radius="lg" padding={3} gap={3}>
+  <svg viewBox="0 0 700 180" width="100%">
+    <defs>
+      <linearGradient id="banner">
+        <stop offset="0%" stopColor="#0b1220"/>
+        <stop offset="100%" stopColor="#18364d"/>
+      </linearGradient>
+    </defs>
+    <rect width="700" height="180" rx="6" fill="url(#banner)"/>
+    <text x="350" y="85" textAnchor="middle" fontSize="52" fontWeight="bold" fill="#f8fafc">niraj</text>
+    <text x="350" y="118" textAnchor="middle" fontSize="15" fill="#8dd9ed">Exploring AI, Quantitative Finance &amp; Algorithmic Trading</text>
+  </svg>
+  
 ## About me
 
-I enjoy understanding how intelligent systems work, finding patterns in financial markets, and turning ideas into code.
+I enjoy understanding how intelligent systems work,
+finding patterns in financial markets, and turning
+ideas into code.
 
 ```console
 niraj@github:~$ whoami
 Curious developer & researcher
+
 niraj@github:~$ interests
 AI | Quant Finance | Algorithmic Trading
+
 niraj@github:~$ status
 Learning & experimenting
-```
 
-## Technical toolkit
 
-### <img src="./assets/code.svg" width="22" alt=""> Programming
-Python · SQL
+<box border radius="lg" padding={3} gap={3}>
+  <svg viewBox="0 0 700 180" width="100%">
+    <defs>
+      <linearGradient id="banner">
+        <stop offset="0%" stopColor="#0b1220"/>
+        <stop offset="100%" stopColor="#18364d"/>
+      </linearGradient>
+    </defs>
+    <rect width="700" height="180" rx="6" fill="url(#banner)"/>
+    <text x="350" y="85" textAnchor="middle" fontSize="52" fontWeight="bold" fill="#f8fafc">niraj</text>
+    <text x="350" y="118" textAnchor="middle" fontSize="15" fill="#8dd9ed">Exploring AI, Quantitative Finance &amp; Algorithmic Trading</text>
+  </svg>
+  **About me**
 
-### <img src="./assets/tools.svg" width="22" alt=""> Development tools
-Git · GitHub · Linux
+  I enjoy understanding how intelligent systems work, finding patterns in financial markets, and turning ideas into code.
 
-### <img src="./assets/data.svg" width="22" alt=""> Data & integration
-SQLite · REST API integration
+  <box background="#0b1220" radius="md" padding={3} theme="dark">
+    <text color="#8dd9ed" size="sm">niraj@github:~$ whoami</text>
+    <text color="#e2e8f0" size="sm">Curious developer & researcher</text>
+    <text color="#8dd9ed" size="sm">niraj@github:~$ interests</text>
+    <text color="#e2e8f0" size="sm">AI | Quant Finance | Algorithmic Trading</text>
+  </box>
+  **Technical Toolkit**
+  <row wrap="wrap">
+    {#each ["Python","SQL","Git","GitHub","Linux","SQLite","REST API","Backtesting"] as skill}
+      <badge color="#0B1220"><text color="#8DD9ED">{skill}</text></badge>
+    {/each}
+  </row>
+  **Currently Learning**
+  - Machine Learning
+  - Deep Learning
+  - Reinforcement Learning
+  - Quantitative Finance
+  - Algorithmic Trading
+  - Python Development
+</box>
 
-### <img src="./assets/quant.svg" width="22" alt=""> Quantitative research
-Strategy backtesting · Market data analysis
-
-## Currently learning
-
-- Machine Learning
-- Deep Learning
-- Reinforcement Learning
-- Quantitative Finance
-- Algorithmic Trading
-- Python Development
-
-## Research interests
-
-- Intelligent systems and machine learning
-- Market behaviour and quantitative research
-- Algorithmic trading and strategy evaluation
+**Note:** This version uses externally hosted banner and badge services. It requires only `README.md`, but the banner is simpler than the original geometric design.
