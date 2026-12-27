@@ -69,4 +69,3 @@ Learning & experimenting
   - Python Development
 </box>
 
-**Note:** This version uses externally hosted banner and badge services. It requires only `README.md`, but the banner is simpler than the original geometric design.
