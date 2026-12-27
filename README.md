@@ -15,10 +15,6 @@
 ## 🐦 Latest Tweet
 [![](https://gtce.itsvg.in/api?username=https://mobile.twitter.com/niraaajvaknis)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
-
-
 
 ---
 [![](https://visitcount.itsvg.in/api?id=niraaaj&icon=0&color=3)](https://visitcount.itsvg.in)
